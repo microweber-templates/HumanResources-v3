@@ -8,14 +8,23 @@
             "email": "info@microweber.com"
         }
     ],
-    "keywords": ["website", "cms", "template" , "business", "agency", "marketing & advertising", "jobs", "Managment" ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "business",
+        "agency",
+        "marketing and advertising",
+        "jobs",
+        "Managment"
+    ],
     "extra": {
         "laravel": {
             "providers": [],
-            "aliases": {
-
-            }
-        }
+            "aliases": {}
+        },
+        "preview_url": "https://templates.microweber.com/human-resources2/public",
+        "target-dir": "HumanResources"
     },
     "autoload": {
         "psr-4": {
@@ -29,8 +38,5 @@
             "Templates\\HumanResources\\Tests\\": "tests/"
         }
     },
-    "extra": {
-        "preview_url": "https://templates.microweber.com/human-resources2/public"
-    },
-    "target-dir": "HumanResources"
+    "license": "MIT"
 }
