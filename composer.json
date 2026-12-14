@@ -1,0 +1,36 @@
+{
+    "name": "microweber-templates/humanresources",
+    "description": "",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": ["website", "cms", "template" , "business", "agency", "marketing & advertising", "jobs", "Managment" ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Templates\\HumanResources\\": "",
+            "Templates\\HumanResources\\Database\\Factories\\": "database/factories/",
+            "Templates\\HumanResources\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Templates\\HumanResources\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "preview_url": "https://templates.microweber.com/human-resources2/public"
+    },
+    "target-dir": "HumanResources"
+}
