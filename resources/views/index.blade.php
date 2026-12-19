@@ -160,6 +160,7 @@
         color: rgb(244, 162, 97);
     }
     body.HumanResources .hr-foot small { color: #fff; display: block; }
+    body.HumanResources .hr-foot small.hr-copy { color: rgb(255, 170, 121); }
     body.HumanResources .hr-foot small.hr-create-row,
     body.HumanResources .hr-foot small.hr-create-row a {
         color: rgb(244, 162, 97);
@@ -170,6 +171,23 @@
         text-align: right;
         padding-right: 38px;
         box-sizing: border-box;
+    }
+    @media (min-width: 801px) {
+        body.HumanResources .hr-foot {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            justify-items: center;
+        }
+        body.HumanResources .hr-book,
+        body.HumanResources .hr-social { grid-column: 1 / -1; }
+        body.HumanResources .hr-copy {
+            grid-column: 1;
+            justify-self: start;
+            text-align: left;
+            padding-left: 14px;
+        }
+        body.HumanResources .hr-create-row { grid-column: 2; justify-self: stretch; }
     }
     @media (max-width: 800px) {
         body.HumanResources .hr-top { min-height: 81px; padding: 0 16px 0 0; }
@@ -205,7 +223,7 @@
         <a href="https://twitter.com/" aria-label="Twitter" target="_blank"><i class="mdi mdi-twitter mdi-36px"></i></a>
         <a href="https://linkedin.com/in/" aria-label="LinkedIn" target="_blank"><i class="mdi mdi-linkedin mdi-36px"></i></a>
     </div>
-    <small>© All Rights Reserved.</small>
+    <small class="hr-copy">© All Rights Reserved.</small>
     <small class="hr-create-row"><a class="hr-create" href="https://microweber.com/">Create a website</a> with <a class="hr-create" href="https://microweber.org" target="_blank">Microweber</a></small>
 </footer>
 @endsection
