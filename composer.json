@@ -23,7 +23,7 @@
             "providers": [],
             "aliases": {}
         },
-        "preview_url": "https://humanresources.sites.microweber.page",
+        "preview_url": "https://humanresources.sites.microweber.page/",
         "target-dir": "HumanResources"
     },
     "autoload": {
