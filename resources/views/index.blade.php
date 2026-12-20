@@ -201,6 +201,23 @@
             max-height: 744px !important;
         }
     }
+/* mw-menu-close */
+body.HumanResources #hr-menu:checked ~ .hr-burger { position: relative; }
+body.HumanResources #hr-menu:checked ~ .hr-burger span { visibility: hidden; }
+body.HumanResources #hr-menu:checked ~ .hr-burger::before {
+    content: "\00d7";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 34px;
+    line-height: 1;
+    font-weight: 300;
+    pointer-events: none;
+}
+
 </style>
 @endsection
 
@@ -226,5 +243,34 @@
     <small class="hr-copy">© All Rights Reserved.</small>
     <small class="hr-create-row"><a class="hr-create" href="https://microweber.com/">Create a website</a> with <a class="hr-create" href="https://microweber.org" target="_blank">Microweber</a></small>
 </footer>
+<script>
+/* mw-menu-close */
+(function () {
+    var input = document.getElementById('hr-menu');
+    var root = document.querySelector('.hr-top');
+    var nav = document.querySelector('.hr-menu');
+    if (!input || !root || !nav) return;
+    var label = root.querySelector('label[for="hr-menu"]');
+    function closeMenu() {
+        input.checked = false;
+        if (label) label.setAttribute('aria-label', 'Menu');
+    }
+    root.addEventListener('click', function (event) {
+        if (event.target.closest('a')) closeMenu();
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') closeMenu();
+    });
+    document.addEventListener('click', function (event) {
+        if (!input.checked) return;
+        if (root.contains(event.target)) return;
+        closeMenu();
+    });
+    input.addEventListener('change', function () {
+        if (label) label.setAttribute('aria-label', input.checked ? 'Close menu' : 'Menu');
+    });
+})();
+</script>
+
 @endsection
 
