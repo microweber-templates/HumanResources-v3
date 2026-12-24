@@ -251,6 +251,7 @@ body.HumanResources #hr-menu:checked ~ .hr-burger::before {
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 <header class="hr-top">
     <a class="hr-mark" href="{{ site_url() }}">HR</a>
     <input class="hr-menu-input" id="hr-menu" type="checkbox" aria-label="Menu">
@@ -322,5 +323,6 @@ body.HumanResources #hr-menu:checked ~ .hr-burger::before {
 })();
 </script>
 
+</div>
 @endsection
 
